@@ -31,6 +31,7 @@ plan/         # gobierno del swarm (montar-plan)
 | e-sdk | `alephscriptorium-eng/E_SDK` | `90e53544e8b78722ec8e22230740bfa107fa2cc8` |
 | o-sdk | `alephscriptorium-eng/O_SDK` | `632ee2a2bbb10a19efbc57b2f0a847dd04333ff9` |
 | a-sdk | `escrivivir-co/aleph-scriptorium` | `e5573f8e5b248aff6e19aee5cd51b0fe7b086c1b` |
+| ñ-sdk | `alephscriptorium-eng/ENYE_SDK` | `f1e22ba9f8d35c8c67f346d96c9f5138519340b3` |
 
 ```bash
 git submodule update --init --recursive
