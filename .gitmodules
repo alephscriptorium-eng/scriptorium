@@ -34,3 +34,7 @@
 	path = codebase/h-sdk
 	url = https://github.com/alephscriptorium-eng/H_SDK.git
 	branch = main
+[submodule "codebase/ñ-sdk"]
+	path = codebase/ñ-sdk
+	url = https://github.com/alephscriptorium-eng/ENYE_SDK.git
+	branch = main

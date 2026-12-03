@@ -18,6 +18,7 @@ historico crudo aqui. BACKSTAGE del vigia: rama `scriptorium-vigilancia`
 | o-sdk | `632ee2a2bbb10a19efbc57b2f0a847dd04333ff9` | **ausente** (F3a: no excavar) | `0.x` / lock 0.3.4 | n/a (EXCLUIDO F3) | `o_sdk` (existe; tip `cd4175a`) |
 | a-sdk | `35fd75463fe3ad58c4e9d51a81fda35da02c4ba8` | **presente** (ESTACION declara política) | `0.8.0` | **desviación auditable** · trackeado | `a_sdk` |
 | v-sdk | **sin gitlink** (WP-V11 ⬜ · DV-14: entra con R6-V PASS + acta, GO DA-S11 aparte) | **presente** (`C:\S_LAB\v-sdk\plan`) | `>=0.11.0` | espejo `.claude/skills` del carril | — |
+| ñ-sdk | `f1e22ba9f8d35c8c67f346d96c9f5138519340b3` (**propuesto en PR; pendiente GO DA-S11**) | **ausente** (lleva `PLAN.md` y `ESTADO.md` en la raíz) | — (sin dependencias; no consume el skill) | n/a | — |
 
 **Desfase de gitlinks declarado (DA-S22 · pendiente GO DA-S11):** los
 pins de la tabla están detrás de los tips reales del taller —
